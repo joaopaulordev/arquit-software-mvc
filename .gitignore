@@ -9,3 +9,7 @@ venv.bak/
 
 /venv
 projeto-config.txt
+storage.db
+
+**/__pycache__
+**/.pytest_cache
